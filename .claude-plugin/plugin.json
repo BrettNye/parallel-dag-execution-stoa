@@ -1,0 +1,12 @@
+{
+  "name": "parallel-dag-execution-stoa",
+  "description": "Stoa-substrate-aware overlay for parallel-dag-execution. Adds the dag-implementer-stoa agent variant that participates in the stoa substrate's coordination + learning layer (vault.claim at end-of-task, vault.agent-memory at start, vault.channel-post for multi-controller scenarios). Install alongside parallel-dag-execution; route tasks via the plan's implementer: field.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Brett Nye"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/BrettNye/parallel-dag-execution-stoa",
+  "repository": "https://github.com/BrettNye/parallel-dag-execution-stoa",
+  "keywords": ["dag", "parallel", "subagents", "stoa", "vault", "mcp", "substrate", "claims", "agent-memory"]
+}
