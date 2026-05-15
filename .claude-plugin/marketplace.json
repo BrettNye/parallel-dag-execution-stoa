@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "parallel-dag-execution-stoa",
+  "description": "Marketplace for the parallel-dag-execution-stoa overlay plugin.",
+  "owner": {
+    "name": "Brett Nye"
+  },
+  "plugins": [
+    {
+      "name": "parallel-dag-execution-stoa",
+      "source": "./",
+      "description": "Stoa-substrate-aware overlay for parallel-dag-execution. Adds the dag-implementer-stoa agent variant (vault.claim at end-of-task, vault.agent-memory at start, vault.channel-post for multi-controller scenarios).",
+      "category": "development",
+      "keywords": ["dag", "parallel", "subagents", "stoa", "vault", "mcp", "substrate", "claims", "agent-memory"]
+    }
+  ]
+}
